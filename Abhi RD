@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+    <meta charset="UTF-8">
+    <title>Mazi Website</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; text-align: center; }
+        header { background: #333; color: white; padding: 20px; }
+        section { padding: 50px; }
+        footer { background: #f4f4f4; padding: 10px; position: fixed; width: 100%; bottom: 0; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Welcome to My Website</h1>
+</header>
+
+<section>
+    <h2>Aamcha Vishayi (About Us)</h2>
+    <p>Aamhi tumhala sarvottam seva denyasathi tatpar aahot.</p>
+</section>
+
+<footer>
+    <p>&copy; 2026 Sarva Hakk Rakhiv.</p>
+</footer>
+
+</body>
+</html>
